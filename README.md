@@ -7,3 +7,4 @@
 mainで追加
 conflictブランチで追加
 abcde
+mainで追加2
